@@ -1,10 +1,11 @@
-#  Davison Israel
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Changa+One&duration=4000&pause=1000&color=0150D6&width=435&lines=I'm+Davison;welcome+to+my+gitHub)](https://git.io/typing-svg)
 
 **`FullStack Developer`**
 
 Hi! How's it going? I'm Davison Israel. I graduated in Internet Systems Technology from IFSUL Campus Charqueadas, and I'm currently doing a post-grad in Software Engineering at PUC Minas. Right now, I'm looking for an opportunity to put what I've learned into practice on real projects—contributing to the team while growing fast as a developer.
 
 ###  Languages & Technologies
+
 
 <img 
     align="left" 
