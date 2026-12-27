@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Changa+One&duration=4000&pause=1000&color=0150D6&width=435&lines=I'm+Davison;welcome+to+my+gitHub)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Changa+One&size=30&duration=5000&pause=1000&color=0150D6&width=450&lines=I'm+Davison;welcome+to+my+gitHub)](https://git.io/typing-svg)
 
 **`FullStack Developer`**
 
