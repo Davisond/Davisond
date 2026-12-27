@@ -2,7 +2,7 @@
 
 **`FullStack Developer`**
 
-Hi! How's it going? I'm Davison Israel. I graduated in Internet Systems Technology from IFSUL Campus Charqueadas, and I'm currently doing a post-grad in Software Engineering at PUC Minas. Right now, I'm looking for an opportunity to put what I've learned into practice on real projects—contributing to the team while growing fast as a developer.
+Hi! How's it going? I'm Davison Israel. I graduated in Internet Systems Technology from IFSUL Campus Charqueadas, and I'm currently doing a post-grad in Software Engineering at PUC Minas. Right now, I'm looking for an opportunity to put what I've learned into practice on real projects, contributing to the team while growing fast as a developer.
 
 ###  Languages & Technologies
 
